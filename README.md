@@ -167,5 +167,3 @@ Key CLI flags supported by `start`, `resume`, and `report`: `--target`, `--state
 - **Primary Coding Agent:** **Tirion** (by Sonar), connected to **SonarQube Cloud** via Vortex
 - **Multi-Agent Orchestration Framework:** **Omega** (by Future AGI — `@future-agi/omega-core`, `@future-agi/omega-sdk`, `@future-agi/omega-memory`)
 - **Secondary Development Assistant:** **Antigravity CLI** (used for planning, debugging, test calibration, documentation, and verification)
-#   p h a g e  
- 
